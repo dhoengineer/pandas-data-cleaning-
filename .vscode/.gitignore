@@ -1,0 +1,13 @@
+# Mengabaikan cache dan file hasil kompilasi Python
+__pycache__/
+*.py[cod]
+
+# Mengabaikan folder virtual environment
+.venv/
+venv/
+env/
+
+# Mengabaikan checkpoint Jupyter Notebook dan file sementara editor/OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
